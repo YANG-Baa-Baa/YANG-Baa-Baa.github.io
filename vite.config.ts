@@ -3,6 +3,6 @@ import react from "@vitejs/plugin-react";
 import tsconfigPaths from "vite-tsconfig-paths";
 
 export default defineConfig({
-  base: "/",   // ← 如仓库名变了，这里一起改
-  plugins: [react(), tsconfigPaths()]
+  base: "/",                // ★ 必须是根路径，不能是 /recipe/
+  plugins: [react(), tsconfigPaths()],
 });
